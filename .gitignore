@@ -1,0 +1,61 @@
+﻿# Build artifacts
+/src/Backend/ERP.API/bin/
+/src/Backend/ERP.API/obj/
+/src/Backend/ERP.Application/bin/
+/src/Backend/ERP.Application/obj/
+/src/Backend/ERP.Domain/bin/
+/src/Backend/ERP.Domain/obj/
+/src/Backend/ERP.Infrastructure/bin/
+/src/Backend/ERP.Infrastructure/obj/
+
+# Visual Studio / Rider / VS Code files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+# But if you use 'packages' folder, uncomment the line below
+# packages/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# ASP.NET Core
+wwwroot/lib/
+
+# Dotnet publish folder
+publish/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# User secrets (for development)
+secrets.json
+*.usersecrets.json
+
+# JetBrains Rider
+.idea/
+
+# Others
+*.db
+*.sqlite
+src/Frontend/.env.local

@@ -1,0 +1,209 @@
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 16px 12px 32px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* ----------- FORM LAYOUT ----------- */
+
+.sectionHeader {
+  margin-top: 20px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #ae0b0b;
+}
+
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+
+.formFieldWide {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown {
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+/* top button group (inline in first row) */
+.buttonGroupInline {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+/* main button row at bottom */
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* ----------- TABLE (GRID) ----------- */
+
+.tableWrapper {
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 4px 6px;
+  text-align: center;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* cell inputs */
+
+.cellInput {
+  width: 80px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+
+.cellSelect {
+  width: 90px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+
+/* Add row + delete */
+
+.addRowWrapper {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.deleteRowBtn {
+  border: none;
+  background: #fbe3e3;
+  color: #c00000;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.deleteRowBtn:hover {
+  background: #f5c7c7;
+}
+
+/* ----------- AGREEMENT / FILE STYLES ----------- */
+
+.fileInput {
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  padding: 6px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.agreementActions {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.fileName {
+  font-size: 13px;
+  color: #444;
+}
+
+.linkBtn {
+  background: none;
+  border: none;
+  color: #0066cc;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 13px;
+}
+
+.linkBtn:hover {
+  color: #003366;
+}
+
+.deleteBtn {
+  background: #ffe5e5;
+  border: 1px solid #dd6666;
+  color: #cc0000;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.deleteBtn:hover {
+  background: #ffcccc;
+}
+
+/* ----------- MESSAGE ----------- */
+
+.message {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #b30000;
+}
+
+/* small screens */
+@media (max-width: 900px) {
+  .formRow {
+    flex-direction: column;
+  }
+
+  .formField,
+  .formFieldWide {
+    width: 100%;
+  }
+
+  .buttonGroupInline {
+    align-items: flex-start;
+    margin-top: 10px;
+  }
+}

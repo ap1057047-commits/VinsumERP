@@ -1,0 +1,36 @@
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+}
+
+.message {
+  margin-bottom: 16px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.dropdown {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}

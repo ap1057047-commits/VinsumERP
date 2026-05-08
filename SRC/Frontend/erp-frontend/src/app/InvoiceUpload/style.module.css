@@ -1,0 +1,58 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ae0b0b;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.dropdown,
+.fileInput {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+  height: 38px;
+  min-width: 200px;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.message {
+  text-align: center;
+  color: #333;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.previewContainer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.previewImage {
+  max-width: 500px;
+  max-height: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,137 @@
+.container {
+  padding: 20px 24px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.formRow > div {
+  min-width: 200px;
+}
+
+.fullWidth {
+  flex: 1;
+}
+
+.dropdown {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+.multiSelect {
+  width: 240px;
+  min-height: 80px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 70px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  resize: vertical;
+}
+
+.sectionHeader {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}
+
+.contactCard {
+  flex: 1;
+  min-width: 260px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #fafafa;
+}
+
+.contactTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.message {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #d40000;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.hint {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #888;
+}
+
+@media (max-width: 900px) {
+  .formRow {
+    flex-direction: column;
+  }
+
+  .multiSelect {
+    width: 100%;
+  }
+}
+
+.autocompleteWrapper {
+  position: relative;
+}
+
+.autocompleteList {
+  position: absolute;
+  z-index: 999;
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.autocompleteList li {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.autocompleteList li:hover {
+  background-color: #f0f0f0;
+}

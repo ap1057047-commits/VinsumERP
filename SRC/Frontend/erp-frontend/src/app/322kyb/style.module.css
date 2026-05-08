@@ -1,0 +1,76 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.message {
+  color: #dc2626;
+  margin-bottom: 12px;
+}
+
+.filterBox {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #f9fafb;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.gridRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.dropdown {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+}
+
+.tableFixHead {
+  max-height: 400px;
+  overflow: auto;
+  border: 1px solid #000;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.table td {
+  background-color: #f2f2f2;
+  padding: 6px;
+  font-size: 11px;
+  text-align: center;
+}

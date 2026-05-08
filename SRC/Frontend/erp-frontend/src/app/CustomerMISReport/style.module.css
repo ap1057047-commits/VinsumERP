@@ -1,0 +1,63 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.formRow {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.dropdown {
+  width: 220px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.searchBox {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.searchInput {
+  width: 260px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.autocompleteBox {
+  position: absolute;
+  top: 65px;
+  background: white;
+  border: 1px solid #ccc;
+  width: 260px;
+  z-index: 99;
+  max-height: 200px;
+  overflow-y: auto;
+  border-radius: 6px;
+}
+
+.autocompleteItem {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.autocompleteItem:hover {
+  background: #f1f1f1;
+}
+
+.message {
+  margin-top: 15px;
+  padding: 10px;
+  background: #eaeaea;
+  border-radius: 6px;
+  font-weight: 500;
+}

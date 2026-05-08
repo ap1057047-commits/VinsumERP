@@ -1,0 +1,57 @@
+.container {
+  max-width: 100%;
+  padding: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.tableWrapper {
+  max-height: 400px;
+  overflow: auto;
+  border: 1px solid #ccc;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.table td {
+  background-color: #f2f2f2;
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+}

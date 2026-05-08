@@ -1,0 +1,77 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Dependencies\**" />
+    <EmbeddedResource Remove="Dependencies\**" />
+    <None Remove="Dependencies\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Entities\AspNetRole.cs" />
+    <Compile Remove="Entities\AspNetRoleClaim.cs" />
+    <Compile Remove="Entities\AspNetUser.cs" />
+    <Compile Remove="Entities\AspNetUserClaim.cs" />
+    <Compile Remove="Entities\AspNetUserLogin.cs" />
+    <Compile Remove="Entities\AspNetUserToken.cs" />
+    <Compile Remove="Entities\AuthorizationPolicy.cs" />
+    <Compile Remove="Entities\BillDetail.cs" />
+    <Compile Remove="Entities\BillHeader.cs" />
+    <Compile Remove="Entities\Branch.cs" />
+    <Compile Remove="Entities\BranchMaster.cs" />
+    <Compile Remove="Entities\BranchMenu.cs" />
+    <Compile Remove="Entities\BranchMenuCategory.cs" />
+    <Compile Remove="Entities\ChallanForDrs.cs" />
+    <Compile Remove="Entities\ConsignmentSticker.cs" />
+    <Compile Remove="Entities\CorpCustomerMast.cs" />
+    <Compile Remove="Entities\CreditNoteDetail.cs" />
+    <Compile Remove="Entities\CreditNoteHeader.cs" />
+    <Compile Remove="Entities\Customer.cs" />
+    <Compile Remove="Entities\CustPortalLogin.cs" />
+    <Compile Remove="Entities\DwbData.cs" />
+    <Compile Remove="Entities\DwbDatum.cs" />
+    <Compile Remove="Entities\DwbProductDetail.cs" />
+    <Compile Remove="Entities\EmpLoginAccess.cs" />
+    <Compile Remove="Entities\EmployeeMaster.cs" />
+    <Compile Remove="Entities\FinGlPeriod.cs" />
+    <Compile Remove="Entities\FleetEntry.cs" />
+    <Compile Remove="Entities\FleetExpenseMaster.cs" />
+    <Compile Remove="Entities\FleetxGpsTrackingData.cs" />
+    <Compile Remove="Entities\FleetxGpsTrackingDataView.cs" />
+    <Compile Remove="Entities\FleetxGpsTrackingDatum.cs" />
+    <Compile Remove="Entities\HubStock.cs" />
+    <Compile Remove="Entities\Menu.cs" />
+    <Compile Remove="Entities\MenuCategory.cs" />
+    <Compile Remove="Entities\MenuMast.cs" />
+    <Compile Remove="Entities\MenuRole.cs" />
+    <Compile Remove="Entities\MnfDetail.cs" />
+    <Compile Remove="Entities\MnfHeader.cs" />
+    <Compile Remove="Entities\MnfHeaderHistory.cs" />
+    <Compile Remove="Entities\PartChallanReceive.cs" />
+    <Compile Remove="Entities\PaymentAdjustment.cs" />
+    <Compile Remove="Entities\Podupload.cs" />
+    <Compile Remove="Entities\RoleDetail.cs" />
+    <Compile Remove="Entities\RpeFlowMaster.cs" />
+    <Compile Remove="Entities\RpeIdMaster.cs" />
+    <Compile Remove="Entities\RpeKitMaster.cs" />
+    <Compile Remove="Entities\ServiceMode.cs" />
+    <Compile Remove="Entities\TataGpsTrackingDatum.cs" />
+    <Compile Remove="Entities\Tblmnfdetail.cs" />
+    <Compile Remove="Entities\TcsEntry.cs" />
+    <Compile Remove="Entities\TransferoutDetail.cs" />
+    <Compile Remove="Entities\TransferoutHeader.cs" />
+    <Compile Remove="Entities\User.cs" />
+    <Compile Remove="Entities\UserBranch.cs" />
+    <Compile Remove="Entities\VehicleMaster.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Abstractions" Version="9.0.8" />
+  </ItemGroup>
+
+</Project>

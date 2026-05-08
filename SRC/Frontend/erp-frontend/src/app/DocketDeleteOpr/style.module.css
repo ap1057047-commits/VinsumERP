@@ -1,0 +1,125 @@
+.form {
+    border: 1px solid #e7e7e7;
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.Main_grid {
+    .Btndiv1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        height: 100%;
+        button {
+            width: 100%;
+            min-height: 55.96px;
+            color: #fff;
+            background-color: #26a8dd;
+            text-transform: capitalize;
+        }
+    }
+    .Btndiv {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+
+        height: 100%;
+        button {
+            width: 100%;
+            min-height: 55.96px;
+            color: #fff;
+            background-color: #71c371;
+            text-transform: capitalize;
+        }
+    }
+
+    .Sub_grid {
+        padding: 16px;
+        margin: 3px;
+
+        color: #f4f4f4;
+        border: 1px solid #c6c6c6;
+    }
+}
+.sectionCard {
+    background: #fff;
+    border: 1px solid #e7e7e7;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    h2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+        color: #1f2937;
+    }
+    p {
+        margin: 0;
+        color: #6b7280;
+        font-size: 12px;
+    }
+}
+.actionsRow {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    height: 100%;
+}
+.actionsRow button { min-height: 32px; }
+.actionsRowSingle { display: flex; align-items: center; height: 100%; }
+.actionsRowSingle button { min-height: 32px; }
+.heading {
+    margin-bottom: 32px;
+    h1 {
+        font-size: 24px;
+    }
+}
+.input_div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+.Reset_btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    height: 100%;
+    button {
+        width: 100%;
+        min-height: 55.96px;
+        color: #fff;
+        background-color: #242424;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.6px;
+        align-items: center;
+        display: flex;
+        text-transform: capitalize;
+        border: unset;
+    }
+}
+.section {
+    h2 {
+        font-size: 18px;
+        font-weight: 500;
+        margin: 16px;
+    }
+}
+.service_item {
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+}

@@ -1,0 +1,65 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.filterBox {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  background-color: #f9fafb;
+  margin-bottom: 16px;
+}
+
+.dropdown {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid #000;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table td {
+  background-color: #f2f2f2;
+  padding: 6px;
+  font-size: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}

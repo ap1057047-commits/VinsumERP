@@ -1,0 +1,45 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.tableWrapper {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: auto;
+  border: 1px solid #d1d5db;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: #ffffff;
+  padding: 8px;
+  font-size: 13px;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.table td {
+  padding: 8px;
+  font-size: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}

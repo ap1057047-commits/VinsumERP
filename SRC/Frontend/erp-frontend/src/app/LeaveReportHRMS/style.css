@@ -1,0 +1,346 @@
+/* ===============================
+   ROOT VARIABLES (LOCKED SYSTEM)
+================================ */
+:root {
+  --primary: #dc3545;
+  --primary-dark: #b02a37;
+  --text-dark: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --bg-light: #f8fafc;
+  --card-bg: #ffffff;
+  --header-bg: #0f172a;
+}
+
+/* ===============================
+   BASE
+================================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-light);
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--text-dark);
+}
+
+.attendance-page {
+  padding: 24px;
+  min-height: 100vh;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.attendance-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--header-bg);
+  border-radius: 0 0 12px 12px;
+}
+
+.attendance-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.sub-title {
+  font-size: 12px;
+  color: #cbd5f5;
+}
+
+.header-actions .btn-outline {
+  padding: 8px 16px;
+  font-size: 13px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.header-actions .btn-outline:hover {
+  opacity: 0.85;
+}
+
+/* ===============================
+   FILTER CARD
+================================ */
+.filter-card {
+  margin-top: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.filter-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+/* ===============================
+   FILTER GRID
+================================ */
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.filter-grid.three-col {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.field input,
+.field select {
+  padding: 8px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.15);
+}
+
+/* ===============================
+   ERROR
+================================ */
+.error {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--primary);
+}
+
+/* ===============================
+   FILTER ACTIONS
+================================ */
+.filter-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-primary {
+  padding: 10px 26px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  padding: 10px 26px;
+  background: #6b7280;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+/* ===============================
+   TOOLBAR
+================================ */
+.emp-toolbar {
+  margin: 16px 0 8px;
+}
+
+.emp-toolbar-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ===============================
+   TOOLBAR BUTTONS
+================================ */
+.btn-secondary-outline {
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+}
+
+.btn-secondary-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-excel-sm {
+  background: #198754;
+  color: #fff;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-csv-sm {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ===============================
+   DROPDOWN
+================================ */
+.emp-dropdown {
+  position: relative;
+}
+
+.caret {
+  font-size: 10px;
+}
+
+.emp-dropdown-menu {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  width: 260px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.emp-dropdown-menu label {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.emp-dropdown-menu label:hover {
+  background: #f9fafb;
+}
+
+/* ===============================
+   TABLE SECTION
+================================ */
+.table-section {
+  margin-top: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.table-container {
+  overflow-x: auto;
+  max-height: 70vh;
+}
+
+.wide-table {
+  min-width: 1800px;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.wide-table thead {
+  background: #f1f5f9;
+}
+
+.wide-table th {
+  padding: 10px;
+  text-align: left;
+  font-weight: 600;
+  color: #475569;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.wide-table td {
+  padding: 10px;
+  border-bottom: 1px solid #f1f5f9;
+  white-space: nowrap;
+}
+
+.wide-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.wide-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ===============================
+   EMPTY STATE
+================================ */
+.no-data {
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ===============================
+   SCROLLBAR
+================================ */
+.table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+
+.table-container::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}

@@ -1,0 +1,136 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Search row */
+.formRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+
+.textInput {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.dropdown {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: white;
+}
+
+.buttonRowInline {
+  display: flex;
+  gap: 10px;
+}
+
+/* Header card */
+.headerCard {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 10px;
+  background: #fafafa;
+}
+
+.headerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px 20px;
+}
+
+.headerField {
+  display: flex;
+  flex-direction: column;
+}
+
+.readonlyBox {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #f5f5f5;
+  font-size: 14px;
+}
+
+/* Update section */
+.updateSection {
+  margin-top: 16px;
+  border-top: 1px dashed #ddd;
+  padding-top: 12px;
+}
+
+/* Table */
+.tableContainer {
+  margin-top: 20px;
+  max-height: 60vh;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.sectionHeader {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.table th {
+  background: #f0f0f0;
+  padding: 8px;
+  border: 1px solid #ddd;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  background: #f0f0f0;
+  z-index: 1;
+}
+
+.table td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+/* Bottom buttons & message */
+.buttonRow {
+  margin-top: 20px;
+}
+
+.message {
+  margin-top: 14px;
+  padding: 10px;
+  background: #e9f6ff;
+  border-left: 4px solid #1d72b8;
+  font-size: 14px;
+  color: #0b426a;
+  border-radius: 4px;
+}

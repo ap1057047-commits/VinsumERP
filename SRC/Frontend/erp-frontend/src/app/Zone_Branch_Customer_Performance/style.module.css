@@ -1,0 +1,95 @@
+.container {
+  padding: 20px;
+  background: #fff;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 20px;
+}
+
+.buttonRow {
+  margin-top: 20px;
+}
+
+.message {
+  margin-top: 15px;
+  padding: 12px;
+  background: #ffe4e4;
+  border: 1px solid #ff8a8a;
+  color: #a10000;
+  border-radius: 4px;
+}
+
+/* ---------------------------- TABLE LOOKS GOOD ---------------------------- */
+
+.tableWrapper {
+  margin-top: 30px;
+  padding: 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: 500px;
+  background: #fff;
+}
+
+/* Style ANY table inside wrapper (this is the key) */
+
+.tableWrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.tableWrapper th {
+  background: #004c97;
+  color: white;
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-weight: 600;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.tableWrapper td {
+  padding: 8px 12px;
+  border: 1px solid #e1e1e1;
+  white-space: nowrap;
+  color: #333;
+}
+
+.tableWrapper tr:nth-child(even) {
+  background: #f8f8f8;
+}
+
+.tableWrapper tr:hover {
+  background: #eef6ff;
+}
+
+.tableWrapper a {
+  color: #0066cc !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tableWrapper a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,60 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 20px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.formRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.message {
+  padding: 10px;
+  margin-top: 10px;
+  background: #ffe8e8;
+  border-left: 4px solid #d40000;
+  color: #444;
+  font-size: 14px;
+}
+
+.tableContainer {
+  margin-top: 20px;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 400px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.table th {
+  background: #d40000;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.table td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.table tr:nth-child(even) {
+  background: #f8f8f8;
+}

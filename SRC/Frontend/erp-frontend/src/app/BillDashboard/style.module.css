@@ -1,0 +1,69 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.gridWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 20px;
+}
+
+.tableCard {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.tableTitle {
+  padding: 10px 12px;
+  background-color: #f3f4f6;
+  font-weight: 600;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.tableWrapper {
+  max-height: 320px;
+  min-height: 200px;
+  overflow-y: auto;
+  overflow-x: auto; 
+}
+
+.table {
+  width: 100%;
+  min-height: 200px;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table td {
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  background-color: #ae0b0b;
+  z-index: 1;
+}

@@ -1,0 +1,72 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.infoRow {
+  background: #f3f3f3;
+  padding: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+}
+
+.formRow {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.dropdown {
+  width: 180px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.rowCard {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  background: #fafafa;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.fullWidth {
+  grid-column: span 4;
+}
+
+.deleteBtn {
+  background: #dc3545;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttonRow {
+  margin-top: 20px;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #d40000;
+}
+
+.dateInput {
+  width: 180px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}

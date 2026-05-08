@@ -1,0 +1,68 @@
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px 20px;
+  margin-bottom: 16px;
+}
+
+.dropdown {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 14px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 80px;
+  resize: vertical;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.message {
+  margin-top: 16px;
+  padding: 10px 14px;
+  background: #f3f3f3;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auditBox {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.radioGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}

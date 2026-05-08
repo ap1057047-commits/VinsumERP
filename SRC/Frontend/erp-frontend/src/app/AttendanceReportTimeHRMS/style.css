@@ -1,0 +1,125 @@
+/* Blue Theme Copied from JobFunctionHRMS */
+:root {
+  --primary: #2563eb;
+  --border: #e2e8f0;
+  --text-main: #1e293b;
+}
+
+body {
+  background: #f1f5f9;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  font-size: 13px;
+}
+
+.dashboard-container {
+  padding: 15px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+/* Header */
+.page-header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.btn-manual {
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+/* Cards & Forms */
+.glass-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.form-grid-horizontal {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  flex: 1;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 5px;
+}
+
+.input-group input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  color: white;
+}
+
+.btn-submit {
+  background: #ef4444;
+  /* Red Submit Button as per user pref */
+}
+
+.search-wrapper {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 8px;
+  top: 9px;
+  color: #94a3b8;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding: 8px 10px 8px 30px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}

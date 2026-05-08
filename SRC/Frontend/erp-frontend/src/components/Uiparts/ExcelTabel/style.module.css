@@ -1,0 +1,32 @@
+.mainTabel_div {
+  margin-top: 16px;
+
+  .tabel_heading {
+    /* background-image: linear-gradient(to bottom right, #dc2626, #991b1b); */
+    background-color: #252525;
+    tr{
+        th{
+        text-align: left}
+    }
+
+    th {
+      color: #fff;
+    }
+  }
+  tbody {
+    tr {
+      &:nth-of-type(odd) {
+        background-color: #f2f2f2;
+      }
+    
+    }
+  }
+    th {
+         min-width: 180px;
+       
+      }
+       td {
+          min-width: 180px;
+          text-align: left;
+        }
+}

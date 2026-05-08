@@ -1,0 +1,70 @@
+.Main_div {
+  height: 100%;
+
+
+  .form_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    
+    .cardStyle {
+      background-color: #f4f4f4;
+  margin: 5rem 0;
+
+      border-radius: 0.5rem;
+      box-shadow: 0 10px 10px 0 #0000000d;
+      margin-bottom: 1.5rem;
+      border: 1px solid #c6c6c6;
+      width: 100%;
+      max-width: 60%;
+      .Heading {
+        color: #fff; /* text-white */
+        background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+display: flex;
+align-items: center;
+justify-content: space-between;
+        padding: 16px;
+        border-top-left-radius: 0.5rem; /* rounded-t-lg */
+        border-top-right-radius: 0.5rem;
+        img{
+          width: 150px;
+          height: 50px;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+  .label{
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 10px;
+  }
+  .container_btn_file {
+    background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 500;
+    height: 48px;
+    letter-spacing: 0.6px;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+  .btndiv {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    cursor: pointer;
+
+  }
+  .Reset_btn {
+    color: #fff !important;
+    background-color: #242424;
+    font-size: 14px;
+    font-weight: 500;
+    height: 48px;
+    letter-spacing: 0.6px;
+    text-transform: capitalize;
+  }
+}
+

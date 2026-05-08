@@ -1,0 +1,50 @@
+.LoginLayout {
+  max-width: 35% !important;
+}
+
+.center {
+  padding: 32px;
+}
+
+.footer_content {
+  color: #fff !important;
+  background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 8px;
+.footer_content2{
+  
+}
+  ul {
+    display: flex;
+    justify-content: space-between;
+    li {
+      font-size: 10px;
+      font-weight: 400;
+      line-height: 16px;
+    }
+  }
+  .companyName{
+    text-align: end;
+  span{
+    font-size: 12px;
+  }}
+}
+.btn {
+  margin-top: 2rem;
+  text-align: center;
+
+  .container_btn_file {
+    background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 500;
+    height: 48px;
+    letter-spacing: 0.6px;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+}

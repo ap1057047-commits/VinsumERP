@@ -1,0 +1,12 @@
+E:\Vinsum\Projects\ERP\ERP.Database\bin\Debug\net8.0\ERP.Database.deps.json
+E:\Vinsum\Projects\ERP\ERP.Database\bin\Debug\net8.0\ERP.Database.dll
+E:\Vinsum\Projects\ERP\ERP.Database\bin\Debug\net8.0\ERP.Database.pdb
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.GeneratedMSBuildEditorConfig.editorconfig
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.AssemblyInfoInputs.cache
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.AssemblyInfo.cs
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.csproj.CoreCompileInputs.cache
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.sourcelink.json
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.dll
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\refint\ERP.Database.dll
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ERP.Database.pdb
+E:\Vinsum\Projects\ERP\ERP.Database\obj\Debug\net8.0\ref\ERP.Database.dll

@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace ERP.Domain.Entities.Current;
+
+public partial class TcsDocsUpload
+{
+    public int TcsNumber { get; set; }
+
+    public int MnfHdrId { get; set; }
+
+    public string? FileType { get; set; }
+
+    public string? FileFullName { get; set; }
+
+    public string? FilePath { get; set; }
+
+    public DateTime? CreateDate { get; set; }
+
+    public int? CreateBy { get; set; }
+
+    public DateTime? ModifyDate { get; set; }
+
+    public int? ModifyBy { get; set; }
+}

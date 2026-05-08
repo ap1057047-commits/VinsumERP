@@ -1,0 +1,64 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.formBox {
+  border: 1px solid #d1d5db;
+  padding: 16px;
+  background-color: #f9fafb;
+  margin-bottom: 20px;
+}
+
+.formRow {
+  margin-bottom: 16px;
+}
+
+.dropdown {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.buttonRow {
+  margin-top: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid #d1d5db;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #1f2937;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table td {
+  padding: 8px;
+  font-size: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}

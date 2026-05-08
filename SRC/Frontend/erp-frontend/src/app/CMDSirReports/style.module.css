@@ -1,0 +1,64 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.filterRow {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.dropdown {
+  width: 280px;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.tableWrapper {
+  max-height: 420px;
+  overflow: auto;
+  border: 1px solid #d1d5db;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table td {
+  padding: 8px;
+  font-size: 12px;
+  text-align: center;
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #e5e7eb;
+}

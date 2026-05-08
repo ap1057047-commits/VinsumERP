@@ -1,0 +1,36 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.filterBox {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  background-color: #f9fafb;
+  margin-bottom: 16px;
+}
+
+.buttonRow {
+  display: flex;
+  align-items: flex-end;
+}
+
+.tableWrapper {
+  margin-top: 16px;
+  overflow-x: auto;
+  border: 1px solid #000;
+}

@@ -1,0 +1,140 @@
+/* Global toolbar styles (moved out of .Main_div scope) */
+.headerBar {
+  background-color: #a30808;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 12px;
+  font-weight: 700;
+}
+.cellBox {
+  border: 1px solid #7f1d1d;
+  padding: 8px 12px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+}
+.BtnBlue {
+  background-color: #1ec6f2;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 600;
+  height: 48px;
+  border: none;
+  text-transform: capitalize;
+}
+.BtnGreen {
+  background-color: #2f9e44;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 600;
+  height: 48px;
+  border: none;
+  text-transform: capitalize;
+}
+
+.Main_div {
+  height: 100%;
+
+  .form_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    .cardStyle {
+      background-color: #f4f4f4;
+
+      border-radius: 0.5rem;
+      box-shadow: 0 10px 10px 0 #0000000d;
+      border: 1px solid #c6c6c6;
+      width: 100%;
+      max-width: 60%;
+      .Heading {
+        color: #fff; /* text-white */
+        background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px;
+        border-top-left-radius: 0.5rem; /* rounded-t-lg */
+        border-top-right-radius: 0.5rem;
+        img {
+          width: 150px;
+          height: 50px;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+  .label {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 10px;
+  }
+  .container_btn_file {
+    background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 500;
+    height: 48px;
+    letter-spacing: 0.6px;
+    border: unset;
+
+    text-transform: capitalize;
+  }
+  .btndiv {
+    display: flex;
+    gap: 16px;
+    margin-top: 22px;
+  }
+  .Reset_btn {
+    color: #fff !important;
+    background-color: #242424;
+    font-size: 14px;
+    font-weight: 500;
+    height: 48px;
+    letter-spacing: 0.6px;
+    text-transform: capitalize;
+    border: unset;
+
+  }
+  .Show_btn{
+   color: #fff !important;
+       background-image: linear-gradient(to bottom right, #dc2626, #991b1b);
+
+    font-size: 14px;
+    font-weight: 500;
+    border-color: #c4c4c4;
+    height: 48px;
+    letter-spacing: 0.6px;
+    text-transform: capitalize;
+  }
+}
+
+/* Compact variants for denser forms */
+.compactCell { padding: 8px; min-height: 72px; }
+.compactLabel { font-size: 12px; margin-bottom: 4px; color: #6b7280; }
+
+/* Normalize native control heights inside cells for visual alignment */
+.cellBox input[type="text"],
+.cellBox select,
+.cellBox textarea {
+  height: 40px;
+}
+.cellBox textarea { height: 40px; resize: vertical; }
+
+@media (min-width: 320px) and (max-width: 768px) {
+  .cardStyle {
+    max-width: 100%;
+    margin: 1rem;
+  }
+
+  .Heading h1 {
+    font-size: 1.2rem;
+  }
+
+  .btndiv {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

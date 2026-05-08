@@ -1,0 +1,436 @@
+/* ------------------ HEADER ------------------ */
+.header {
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+    position: sticky;        /* 🔥 important */
+  top: 0;                  /* 🔥 important */
+  z-index: 1000;           /* 🔥 important */
+}
+
+/* ------------------ TOP BAR ------------------ */
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #f8f8f8;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 36px;
+}
+
+.erpTitle {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.searchSection {
+  position: relative;
+  width: 350px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 34px 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.searchIcon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: gray;
+}
+
+.searchDropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 200;
+  border-radius: 6px;
+}
+
+.searchResult {
+  display: block;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+}
+
+.searchResult:hover {
+  background: #efefef;
+}
+
+/* ------------------ USER + BRANCH ------------------ */
+.rightControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.branchSelect {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  color: #000;
+}
+
+.userBox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  position: relative;
+  background: white;
+}
+
+.userDropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 180px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  z-index: 300;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.userDropdownBtn {
+  width: 100%;
+  padding: 8px 12px;
+  text-align: left;
+  background: white;
+  border: none;
+  font-size: 14px;
+}
+
+.userDropdownBtn:hover {
+  background: #f2f2f2;
+}
+
+/* ------------------ NAVBAR ------------------ */
+.navbar {
+  background: #dc3545;
+  color: white;
+  position: relative;
+}
+
+.navListContainer {
+  /* max-width: 1250px;
+  margin: 0 auto; */
+}
+
+.navList {
+  display: flex;
+  justify-content: flex-start;
+  gap: 14px;
+  list-style: none;
+  padding: 10px 16px;
+  margin: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navTitle {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 10px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.navItem:hover .navTitle {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+/* ------------------ MEGA MENU ------------------ */
+.dropdownContainer {
+  display: none;
+}
+
+.navItem:hover .dropdownContainer {
+  display: block;
+}
+
+.dropdownContainer {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0; /* default */
+  background: white;
+  color: #222;
+  min-width: 750px;
+  max-width: 1100px;
+  padding: 16px 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  z-index: 150;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+
+  /* prevent overflow */
+  transform-origin: top left;
+}
+
+.dropdownContainer.rightAligned {
+  left: auto !important;
+  right: 0 !important;
+  transform-origin: top right;
+}
+
+/* Flex grid for columns */
+.menuRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* Each column */
+.menuCol {
+  width: 200px;
+  min-width: 200px;
+}
+
+.colHeader {
+  font-weight: 700;
+  color: #ae0b0b;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.colList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.colList li {
+  margin-bottom: 6px;
+}
+
+.colLink {
+  text-decoration: none;
+  font-size: 12px;
+  color: #4a5565;
+  font-weight: 500;
+}
+
+.colLink:hover {
+  color: #ed1c24;
+  text-decoration: underline;
+}
+
+/* small screens */
+@media (max-width: 900px) {
+  .searchSection {
+    width: 200px;
+  }
+  .menuCol {
+    width: 160px;
+  }
+}
+
+/* ---------- TOP BAR NEW DESIGN ---------- */
+.topBar {
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.topBarContainer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  height: 60px !important;
+  width: 100% !important;
+  padding: 0 8px !important;
+  box-sizing: border-box !important;
+}
+
+/* Left block */
+.logoBlock {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topLogo {
+  height: 48px;
+}
+
+/* Right block */
+.profileBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  position: relative;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.profileBox:hover {
+  background: #f5f5f5;
+}
+
+/* Profile icon circle */
+.profileIcon {
+  background: #d40000;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profileInitial {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Username + role */
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.profileName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222;
+}
+
+.profileRole {
+  font-size: 11px;
+  color: #999;
+}
+
+/* Dropdown */
+.userDropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 180px;
+  background: white;
+  color: #000;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+.userDropdownBtn {
+  width: 100%;
+  padding: 10px 12px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.userDropdownBtn:hover {
+  background: #f4f4f4;
+}
+
+.middleTools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  margin-left: 30px;
+}
+
+.branchSelect {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 13px;
+  height: 34px;
+}
+
+.searchSection {
+  position: relative;
+  width: 260px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 7px 34px 7px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  color: #000;
+  font-size: 13px;
+}
+
+.searchIcon {
+  position: absolute;
+  right: 10px;
+  top: 9px;
+  color: gray;
+  opacity: 0.7;
+}
+
+.searchDropdown {
+  position: absolute;
+  top: 38px;
+  left: 0;
+  width: 100%;
+  background: white;
+  color: #000;
+  border: 1px solid #ddd;
+  z-index: 200;
+  max-height: 230px;
+  overflow-y: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.searchResult {
+  display: block;
+  padding: 8px 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+.searchResult:hover {
+  background: #f5f5f5;
+}
+
+.rightTools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto; 
+}

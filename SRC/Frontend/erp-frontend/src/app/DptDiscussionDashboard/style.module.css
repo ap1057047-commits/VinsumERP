@@ -1,0 +1,66 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.cardRow {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  padding: 16px 32px;
+  background-color: #f3f4f6;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  background-color: #e5e7eb;
+}
+
+.activeCard {
+  border-color: #ae0b0b;
+  background-color: #fee9e9;
+}
+
+.tableWrapper {
+  margin-top: 16px;
+  overflow-x: auto;
+  border: 1px solid #d1d5db;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.table td {
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}

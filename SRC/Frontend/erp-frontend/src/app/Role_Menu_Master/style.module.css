@@ -1,0 +1,53 @@
+.container {
+  padding: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  color: #dc2626;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.dropdown {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.tableWrapper {
+  margin-top: 16px;
+  border: 1px solid #000;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #ae0b0b;
+  color: white;
+  padding: 8px;
+}
+
+.table td {
+  background-color: #f2f2f2;
+  padding: 6px;
+}
+
+.buttonRow {
+  margin-top: 16px;
+}

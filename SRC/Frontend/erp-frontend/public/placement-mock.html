@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Placement Request - Visual Mock</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{ --brand-red:#a30808; --border:#7f1d1d; --text:#1f2937; --blue:#1ec6f2; --green:#2f9e44; }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:#fff}
+    .page{ max-width:1200px;margin:0 auto; padding:0 12px 32px; }
+    .header{ background:var(--brand-red);color:#fff;text-align:center;font-weight:700;padding:12px;border-bottom:1px solid #861515;position:sticky;top:0;z-index:10; }
+    .panel{ border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-top:16px;background:#fff; }
+    .toolbar{ display:grid;gap:0;border-bottom:1px solid var(--border); grid-template-columns:repeat(12,1fr); }
+    .cell{ border-right:1px solid var(--border); padding:12px;min-height:78px; display:flex; align-items:center; }
+    .cell:last-child{border-right:none}
+    .label{font-size:13px;margin-bottom:6px;color:#6b7280}
+    .field{width:100%}
+    input[type="text"], select, textarea{ width:100%; padding:10px 12px; border:1px solid #cfcfcf; border-radius:8px; background:#fff; outline:none; font:inherit; }
+    textarea{min-height:44px; resize:vertical}
+    input:focus, select:focus, textarea:focus{border-color:#9a1b1b}
+    .actions{display:flex;gap:12px; justify-content:flex-end; padding:12px}
+    .btn{display:inline-flex; align-items:center; justify-content:center;height:44px; padding:0 18px; border:none; border-radius:8px;color:#fff; font-weight:600; cursor:pointer;}
+    .btn-blue{background:var(--blue)} .btn-green{background:var(--green)} .btn-dark{background:#2b2b2b}
+    .col-4{grid-column:span 4} .col-6{grid-column:span 6} .col-8{grid-column:span 8} .col-12{grid-column:span 12}
+    @media (max-width:1024px){ .col-4{grid-column:span 6} .col-6{grid-column:span 12} .col-8{grid-column:span 12} }
+    @media (max-width:640px){ .toolbar{grid-template-columns:1fr} .cell{border-right:none;border-bottom:1px solid var(--border)} .cell:last-child{border-bottom:none} }
+  </style>
+</head>
+<body>
+  <div class="header">Placement Request</div>
+  <main class="page">
+    <section class="panel">
+      <div class="toolbar">
+        <div class="cell col-4"><div class="field"><div class="label">Placement Date</div><input type="text" placeholder="YYYY-MM-DD" /></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">Movement Type</div><select><option value="">Select</option><option>Pickup</option><option>Delivery</option><option>Transfer</option></select></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">From (Branch / Customer)</div><div style="display:flex; gap:12px;"><select style="width:160px"><option>Branch</option><option>Customer</option></select><input type="text" placeholder="Select or type" /></div></div></div>
+        <div class="cell col-12"><div class="field"><div class="label">From Address</div><textarea placeholder="Address"></textarea></div></div>
+        <div class="cell col-6"><div class="field"><div class="label">To (Branch / Customer)</div><div style="display:flex; gap:12px;"><select style="width:160px"><option>Branch</option><option>Customer</option></select><input type="text" placeholder="Select or type" /></div></div></div>
+        <div class="cell col-6"><div class="field"><div class="label">To Location</div><input type="text" placeholder="City / Pin" /></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">Required Vehicle Type</div><select><option value="">Select</option><option>TATA 407</option><option>LCV</option><option>Truck</option></select></div></div>
+        <div class="cell col-8"><div class="field"><div class="label">Material</div><input type="text" placeholder="Material description" /></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">Pack Type</div><select><option value="">Select</option><option>Bag</option><option>Box</option><option>Crate</option></select></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">No. of PKGS</div><input type="text" placeholder="0" /></div></div>
+        <div class="cell col-4"><div class="field"><div class="label">Weight (Kg)</div><input type="text" placeholder="0.00" /></div></div>
+        <div class="cell col-12"><div class="field"><div class="label">Available Vehicle No</div><input type="text" placeholder="Vehicle number" /></div></div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-blue" type="button">Preview</button>
+        <button class="btn btn-green" type="button">Submit</button>
+        <button class="btn btn-dark" type="button">Reset</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
